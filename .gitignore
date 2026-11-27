@@ -30,3 +30,12 @@ Thumbs.db
 
 # Logs
 *.log
+# Deployment secrets / local files
+.env
+.env.*
+!.env.example
+
+# Python environment
+env/
+venv/
+.venv/
